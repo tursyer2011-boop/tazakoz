@@ -22,6 +22,7 @@ export type Database = {
           used_at: string | null
           used_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: boolean
@@ -50,6 +51,7 @@ export type Database = {
           region_code: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string
           created_at?: string
@@ -90,6 +92,7 @@ export type Database = {
           total_credits: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           city?: string
           created_at?: string
@@ -130,6 +133,7 @@ export type Database = {
           sender_id: string
           thread_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -165,6 +169,7 @@ export type Database = {
           subject: string
           worker_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -206,6 +211,7 @@ export type Database = {
           status: string
           team_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -247,6 +253,7 @@ export type Database = {
           report_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -291,6 +298,7 @@ export type Database = {
           region: string
           region_code: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           address?: string
@@ -331,6 +339,7 @@ export type Database = {
           user_id: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           amount_kzt: number
           created_at?: string
@@ -367,6 +376,7 @@ export type Database = {
           purpose: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email_masked: string
@@ -403,6 +413,7 @@ export type Database = {
           purpose: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           code_hash: string
@@ -440,6 +451,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_kzt: number
           created_at?: string
@@ -474,6 +486,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           depot_id: string
@@ -510,6 +523,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -568,6 +582,7 @@ export type Database = {
           updated_at: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_activated_at?: string | null
           admin_city?: string
@@ -665,6 +680,7 @@ export type Database = {
           water_body: string
           worker_reward: number
         }
+        ComputedFields: never
         Insert: {
           address?: string
           ai_reason?: string
@@ -746,6 +762,7 @@ export type Database = {
           team_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           is_captain?: boolean
@@ -779,6 +796,7 @@ export type Database = {
           team_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           lat: number
           lng: number
@@ -825,6 +843,7 @@ export type Database = {
           region_code: string
           team_code: string
         }
+        ComputedFields: never
         Insert: {
           admin_topups_today?: number
           captain_id?: string | null
@@ -865,6 +884,7 @@ export type Database = {
           created_at: string
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           chat_id: number
           created_at?: string
@@ -881,15 +901,16 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          parts: Json
+          parts: NonNullable<Json>
           role: string
           thread_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          parts?: Json
+          parts?: NonNullable<Json>
           role: string
           thread_id: string
           user_id: string
@@ -897,7 +918,7 @@ export type Database = {
         Update: {
           created_at?: string
           id?: string
-          parts?: Json
+          parts?: NonNullable<Json>
           role?: string
           thread_id?: string
           user_id?: string
@@ -920,6 +941,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -943,6 +965,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -965,6 +988,7 @@ export type Database = {
           report_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1015,6 +1039,7 @@ export type Database = {
           telegram_notified_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           about?: string
           applicant_age?: number | null
