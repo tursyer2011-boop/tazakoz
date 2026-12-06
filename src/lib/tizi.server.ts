@@ -234,7 +234,7 @@ export async function handleTiziChat(request: Request): Promise<Response> {
     thread_id: threadId,
     user_id: userId,
     role: "user",
-    parts: lastUser.parts as unknown as Json,
+    parts: lastUser.parts as unknown as NonNullable<Json>,
   });
   if (insertError) return Response.json({ error: "Не удалось сохранить сообщение" }, { status: 500 });
 
@@ -293,7 +293,7 @@ export async function handleTiziChat(request: Request): Promise<Response> {
         thread_id: threadId,
         user_id: userId,
         role: "assistant",
-        parts: responseMessage.parts as unknown as Json,
+        parts: responseMessage.parts as unknown as NonNullable<Json>,
       });
       if (error) console.error("tizi: failed to save assistant message", error.message);
     },
